@@ -1,0 +1,15 @@
+C:\Users\PC 408-3\source\repos\OOP-Denis\OOP-Denis\obj\Debug\net10.0\OOP-Denis.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PC 408-3\source\repos\OOP-Denis\OOP-Denis\obj\Debug\net10.0\OOP-Denis.AssemblyInfoInputs.cache
+C:\Users\PC 408-3\source\repos\OOP-Denis\OOP-Denis\obj\Debug\net10.0\OOP-Denis.AssemblyInfo.cs
+C:\Users\PC 408-3\source\repos\OOP-Denis\OOP-Denis\obj\Debug\net10.0\OOP-Denis.csproj.CoreCompileInputs.cache
+C:\Users\PC 408-3\source\repos\OOP-Denis\OOP-Denis\bin\Debug\net10.0\OOP-Denis.exe
+C:\Users\PC 408-3\source\repos\OOP-Denis\OOP-Denis\bin\Debug\net10.0\OOP-Denis.deps.json
+C:\Users\PC 408-3\source\repos\OOP-Denis\OOP-Denis\bin\Debug\net10.0\OOP-Denis.runtimeconfig.json
+C:\Users\PC 408-3\source\repos\OOP-Denis\OOP-Denis\bin\Debug\net10.0\OOP-Denis.dll
+C:\Users\PC 408-3\source\repos\OOP-Denis\OOP-Denis\bin\Debug\net10.0\OOP-Denis.pdb
+C:\Users\PC 408-3\source\repos\OOP-Denis\OOP-Denis\obj\Debug\net10.0\OOP-Denis.dll
+C:\Users\PC 408-3\source\repos\OOP-Denis\OOP-Denis\obj\Debug\net10.0\refint\OOP-Denis.dll
+C:\Users\PC 408-3\source\repos\OOP-Denis\OOP-Denis\obj\Debug\net10.0\OOP-Denis.pdb
+C:\Users\PC 408-3\source\repos\OOP-Denis\OOP-Denis\obj\Debug\net10.0\OOP-Denis.genruntimeconfig.cache
+C:\Users\PC 408-3\source\repos\OOP-Denis\OOP-Denis\obj\Debug\net10.0\ref\OOP-Denis.dll
+C:\Users\PC 408-3\source\repos\OOP-Denis\OOP-Denis\obj\Debug\net10.0\OOP-Denis.csproj.Up2Date

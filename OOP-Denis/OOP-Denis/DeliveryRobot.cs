@@ -12,13 +12,12 @@ namespace OOP_Denis
 
         public DeliveryRobot(string name) : base(name) 
         {
-            room = 204;
-            this.Name = name;
+            
         }
 
         public void DeliverTo(int room) 
         {
-            Console.WriteLine($"Delivered to room {Room}");
+            Console.WriteLine($"Delivered to room {room}");
         }
     }
 }

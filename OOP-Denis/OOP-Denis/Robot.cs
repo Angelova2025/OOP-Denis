@@ -13,14 +13,12 @@ namespace OOP_Denis
         
         public Robot(string name)
         {
-            name = "Lee";
-            Name = name;
-            this.name = Name;
+            this.name = name;
         }
 
-        public void Introduce() 
+        public void Introduce(string name) 
         {
-            Console.WriteLine($"I am a robot {Name}");
+            Console.WriteLine($"I am a robot {name}");
         }
     }
 }

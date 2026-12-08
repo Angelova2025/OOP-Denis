@@ -13,8 +13,7 @@ namespace OOP_Denis
 
         public LibrarianRobot(string name) : base(name)
         {
-            name = "Lee2";
-            this.Name = name;
+            
         }
 
         public void FindBook(string title) 

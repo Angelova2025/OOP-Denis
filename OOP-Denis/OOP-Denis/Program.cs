@@ -6,8 +6,14 @@ namespace OOP_Denis
     {
         static void Main(string[] args)
         {
-            Robot.Introduce();
-            Robot.DeliverTo();
+            LibrarianRobot librarian = new LibrarianRobot("Bukwi");
+            DeliveryRobot Delivery = new DeliveryRobot("Roli");
+
+            librarian.Introduce(librarian.Name);
+            librarian.FindBook("The Little Prince");
+
+            Delivery.Introduce(Delivery.Name);
+            Delivery.DeliverTo(204);
         }
     }
 }
