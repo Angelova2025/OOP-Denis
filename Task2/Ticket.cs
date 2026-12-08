@@ -20,11 +20,13 @@ namespace Task2
             Price = price;
         }
 
-        public void PrintTicket(string showName, decimal price, string schoolName) 
+        public void PrintTicket(string showName, decimal price) 
         {
             Console.WriteLine($"Projection: {showName}");
             Console.WriteLine($"Price: {price:F2} euro");
         }
+
+        
 
 
     }
