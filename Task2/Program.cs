@@ -4,11 +4,11 @@
     {
         static void Main(string[] args)
         {
-            Ticket ticket = new StudentTicket("Разходка сред звездите", "СУ 'Йордан Йовков'", 6.00m);
-            ticket.PrintTicket(ticket.ShowName,ticket.Price);
+            IDelivery bicycle = new BicycleDelivery();
+            IDelivery car = new CarDelivery();
 
-            StudentTicket student = (StudentTicket)ticket;
-            Console.WriteLine($"School {student.SchoolName}");
+            bicycle.Deliver("STREET ROSA 5");
+            car.Deliver("STREET LIPA 12");
         }
     }
 }

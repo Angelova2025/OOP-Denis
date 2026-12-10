@@ -1,0 +1,15 @@
+C:\Users\PC 408-3\source\repos\10.12.2026-DenisZadacha\10.12.2026-DenisZadacha\bin\Debug\net10.0\10.12.2026-DenisZadacha.exe
+C:\Users\PC 408-3\source\repos\10.12.2026-DenisZadacha\10.12.2026-DenisZadacha\bin\Debug\net10.0\10.12.2026-DenisZadacha.deps.json
+C:\Users\PC 408-3\source\repos\10.12.2026-DenisZadacha\10.12.2026-DenisZadacha\bin\Debug\net10.0\10.12.2026-DenisZadacha.runtimeconfig.json
+C:\Users\PC 408-3\source\repos\10.12.2026-DenisZadacha\10.12.2026-DenisZadacha\bin\Debug\net10.0\10.12.2026-DenisZadacha.dll
+C:\Users\PC 408-3\source\repos\10.12.2026-DenisZadacha\10.12.2026-DenisZadacha\bin\Debug\net10.0\10.12.2026-DenisZadacha.pdb
+C:\Users\PC 408-3\source\repos\10.12.2026-DenisZadacha\10.12.2026-DenisZadacha\obj\Debug\net10.0\10.12.2026-DenisZadacha.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PC 408-3\source\repos\10.12.2026-DenisZadacha\10.12.2026-DenisZadacha\obj\Debug\net10.0\10.12.2026-DenisZadacha.AssemblyInfoInputs.cache
+C:\Users\PC 408-3\source\repos\10.12.2026-DenisZadacha\10.12.2026-DenisZadacha\obj\Debug\net10.0\10.12.2026-DenisZadacha.AssemblyInfo.cs
+C:\Users\PC 408-3\source\repos\10.12.2026-DenisZadacha\10.12.2026-DenisZadacha\obj\Debug\net10.0\10.12.2026-DenisZadacha.csproj.CoreCompileInputs.cache
+C:\Users\PC 408-3\source\repos\10.12.2026-DenisZadacha\10.12.2026-DenisZadacha\obj\Debug\net10.0\10.12.2026-DenisZadacha.dll
+C:\Users\PC 408-3\source\repos\10.12.2026-DenisZadacha\10.12.2026-DenisZadacha\obj\Debug\net10.0\refint\10.12.2026-DenisZadacha.dll
+C:\Users\PC 408-3\source\repos\10.12.2026-DenisZadacha\10.12.2026-DenisZadacha\obj\Debug\net10.0\10.12.2026-DenisZadacha.pdb
+C:\Users\PC 408-3\source\repos\10.12.2026-DenisZadacha\10.12.2026-DenisZadacha\obj\Debug\net10.0\10.12.2026-DenisZadacha.genruntimeconfig.cache
+C:\Users\PC 408-3\source\repos\10.12.2026-DenisZadacha\10.12.2026-DenisZadacha\obj\Debug\net10.0\ref\10.12.2026-DenisZadacha.dll
+C:\Users\PC 408-3\source\repos\10.12.2026-DenisZadacha\10.12.2026-DenisZadacha\obj\Debug\net10.0\10.12.20.65D53D9F.Up2Date

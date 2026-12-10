@@ -1,0 +1,12 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Text;
+
+namespace _10._12._2026_DenisZadacha
+{
+    internal interface IAnimal 
+    {
+        void MakeSound(); 
+        
+    }
+}
