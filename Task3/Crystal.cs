@@ -2,9 +2,13 @@
 using System.Collections.Generic;
 using System.Text;
 
-namespace Task3
+namespace Task3 
 {
-    internal class Crystal
+    class Crystal : IReward
     {
+        public int GetPoints()
+        {
+            return 20;
+        }
     }
 }

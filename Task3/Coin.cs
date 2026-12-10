@@ -2,9 +2,13 @@
 using System.Collections.Generic;
 using System.Text;
 
-namespace Task3
+namespace Task3 
 {
-    internal class Coin
+    class Coin : IReward
     {
+        public int GetPoints() 
+        {
+            return 5;
+        }
     }
 }

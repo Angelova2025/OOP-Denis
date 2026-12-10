@@ -4,7 +4,12 @@
     {
         static void Main(string[] args)
         {
-            Console.WriteLine("Hello, World!");
+            IReward coin = new Coin();
+            IReward crystal = new Crystal();
+
+            int total = 2 * coin.GetPoints() + crystal.GetPoints();
+
+            Console.WriteLine($"points sum: {total}");
         }
     }
 }

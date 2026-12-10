@@ -6,5 +6,7 @@ namespace Task3
 {
     internal interface IReward
     {
+        
+        int GetPoints();
     }
 }
